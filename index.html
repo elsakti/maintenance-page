@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mangala | Under Construction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316', // Orange-500
+                        secondary: '#EA580C', // Orange-600
+                        dark: '#0F172A', // Slate-900
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col relative overflow-hidden">
+
+    <!-- Background Elements -->
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div
+            class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 rounded-full blur-[120px] animate-float">
+        </div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary/10 rounded-full blur-[120px] animate-float"
+            style="animation-delay: -3s;"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="w-full p-6 flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <img src="logo.png" alt="Mangala Logo" class="h-10 w-auto">
+
+        </div>
+        <a href="mailto:contact@example.com"
+            class="px-6 py-2 rounded-full border border-slate-200 hover:bg-slate-100 transition-colors text-sm font-medium text-slate-700">
+            Coming Soon..
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col items-center justify-center text-center px-4 z-10 relative">
+
+        <div
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 shadow-sm mb-8 animate-pulse">
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+            <span class="text-sm font-medium text-slate-600">Work in Progress</span>
+        </div>
+
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight text-slate-900">
+            We are building <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">something
+                amazing</span>
+        </h1>
+
+        <p class="text-slate-500 text-lg md:text-xl max-w-2xl mb-12">
+            Our website is currently undergoing scheduled maintenance. We should be back shortly. Thank you for your
+            patience.
+        </p>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full p-6 text-center text-slate-400 text-sm z-10">
+        &copy; 2025 Mangala. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
